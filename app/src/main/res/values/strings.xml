@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bible Loop Helper</string>
+    <string name="listener_label">Bible Loop Helper media monitor</string>
+    <string name="channel_name">Loop monitor</string>
+    <string name="channel_description">Shown while Bible Loop Helper is watching YouVersion audio.</string>
+    <string name="keepalive_title">Bible loop is on</string>
+    <string name="keepalive_text">Watching YouVersion audio so your chapter or verses repeat.</string>
+</resources>
